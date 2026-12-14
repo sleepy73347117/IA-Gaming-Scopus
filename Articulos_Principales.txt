@@ -1,0 +1,20 @@
+ARTICULOS PRINCIPALES - SCOPUS IA EN VIDEOJUEGOS
+Keywords: artificial intelligence, video games, game development
+
+1. AggNet: Deep Learning From Crowds for Mitosis Detection in Breast Cancer Histology Images
+Autores: Albarqouni S., Baur C., Achilles F., Demirci S., Navab N.
+Año: 2016 | Citas: 557
+DOI: 10.1109/TMI.2016.2541504
+Estado: PDF incluido en este repositorio (Articulo1_AggNet.pdf)
+
+2. Intrinsic motivation, curiosity, and learning: Theory and applications in educational technologies
+Autores: Oudeyer P-Y., Gottlieb J., Lopes M.
+Año: 2016 | Citas: 345
+DOI: 10.1016/bs.pbr.2016.05.002
+Link Scopus: https://www.scopus.com/pages/publications/84979942201?origin=resultslist
+
+3. A review on social spam detection: Challenges, open issues, and future directions
+Autores: Rao S., Verma A.K., Bhatia T.
+Año: 2021 | Citas: 207
+DOI: 10.1016/j.eswa.2021.115742
+Link Scopus: https://www.scopus.com/pages/publications/85113167157?origin=resultslist
